@@ -7,7 +7,7 @@
 
 ## Использование
 
-* Стартуем
+* [Стартуем](https://github.com/SequelONE/laravel-imgso/wiki/%D0%A1%D1%82%D0%B0%D1%80%D1%82%D1%83%D0%B5%D0%BC)
 * Базовый URL
 * Imgso фильтры
 * Пользовательские фильтры
