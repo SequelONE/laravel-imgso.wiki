@@ -14,5 +14,5 @@
 
 ## API документация
 
-* Imgso фасад
+* [Imgso фасад](https://github.com/SequelONE/laravel-imgso/wiki/Imgso-%D1%84%D0%B0%D1%81%D0%B0%D0%B4)
 * imgso.js
