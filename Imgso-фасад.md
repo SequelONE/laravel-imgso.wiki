@@ -8,40 +8,40 @@
 - `$url`: URL исходного изображения.
 - `$width`: ширина изображения. Если приоритет `null` находится на `$height`
 - `$height`: Высота изображения. Если приоритет `null` находится на `$width`. Если обе `$width` и `$height` являются `null`, изображение не будет изменено.
-- `$params`: массив [Imgso-фильтры] (Фильтры изображения). (Необязательный)
+- `$params`: массив [параметров изображения](Imgso-фильтры). (Необязательный)
 ##### Возвращаемое значение
 `(string)` URL-адрес, содержащий все параметры
 
 --
 
-#### `Image::make( $path, $params )`
+#### `Imgso::make( $path, $params )`
 
-Create an Image instance and apply the parameters
+Создайте экземпляр изображения и примените параметры
 
-##### Return value
-`(Imagine\Image\ImageInterface)` An Image instance from the Image library
-
---
-
-#### `Image::serve( $url, $config )`
-
-Create an Image instance and apply the parameters
-
-##### Arguments
-- `$url` : The url of an image containing parameters.
-- `$config` : An array of serving configuration options
-
-##### Return value
-`(Illuminate\Http\Response)` A response object for the image
+##### Возвращаемое значение
+`(Imagine\Imgso\ImgsoInterface)` Пример изображения из библиотеки изображений
 
 --
 
-#### `Image::parse( $url )`
+#### `Imgso::serve( $url, $config )`
 
-Parse an URL and get the original path of the image and the parameters.
+Создайте экземпляр изображения и примените параметры
 
-##### Arguments
-- `$url` : The url of an image containing parameters
+##### Аргументы
+- `$url` : URL-адрес изображения, содержащего параметры.
+- `$config` : Массив опций настройки сервировки
 
-##### Return value
-`(array)` An array containing the original `path` of the image and manipulation `options`
+##### Возвращаемое значение
+`(Illuminate\Http\Response)` Объект ответа для изображения
+
+--
+
+#### `Imgso::parse( $url )`
+
+Выполните разбор URL и получите исходный путь к изображению и параметрам.
+
+##### Аргументы
+- `$url` : URL изображения, содержащего параметры
+
+##### Возвращаемое значение
+`(array)` Массив, содержащий исходный `путь` к изображению и `параметры` манипуляции
