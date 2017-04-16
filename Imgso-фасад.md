@@ -1,17 +1,16 @@
-## Methods
+## Методы
 
-#### `Image::url( $url, $width, $height, $params )`<br/>`Image::url( $url, $params )`
+**Imgso::url( $url, $width, $height, $params )<br/>Imgso::url( $url, $params )**
 
-Generate an URL with image parameters.
+Создайте URL-адрес с параметрами изображения.
 
-##### Arguments
-- `$url` : The url of the original image.
-- `$width` : The width of the image. If `null` priority is on `$height`
-- `$height` : The height of the image. If `null` priority is on `$width`. If both `$width` and `$height` are `null` the image is not resized.
-- `$params` : An array of [image parameters](Image-filters). (Optional)
-
-##### Return value
-`(string)` An URL containing all the parameters
+##### Аргументы
+- `$url`: URL исходного изображения.
+- `$width`: ширина изображения. Если приоритет `null` находится на `$height`
+- `$height`: Высота изображения. Если приоритет `null` находится на `$width`. Если обе `$width` и `$height` являются `null`, изображение не будет изменено.
+- `$params`: массив [Imgso-фильтры] (Фильтры изображения). (Необязательный)
+##### Возвращаемое значение
+`(string)` URL-адрес, содержащий все параметры
 
 --
 
