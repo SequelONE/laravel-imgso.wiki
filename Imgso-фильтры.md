@@ -1,9 +1,9 @@
-Image filters can be used to easily manipulate images. You can use those filters both with the `Image:url();` method and `make();`.
+Фильтры изображения могут использоваться, чтобы легко манипулировать изображениями. Вы можете использовать эти фильтры как с помощью метода `Imgso:url();` так и `make();`.
 
-For example:
+Например:
 
 ```php
-echo Image::url('/path/to/image.png',array(
+echo Imgso::url('/path/to/image.png',array(
     'width' => 300,
     'height' => 300,
     'crop' => true,
@@ -11,12 +11,12 @@ echo Image::url('/path/to/image.png',array(
 ));
 ```
 
-It will generate an image url that will a serve a 300x300 black and white version of your image.
+Он будет генерировать URL изображения, который будет служить черно-белой версии вашего изображения размером 300 x 300.
 
-And:
+И:
 
 ```php
-$image = Image::make('/path/to/image.png',array(
+$image = Imgso::make('/path/to/image.png',array(
     'width' => 300,
     'height' => 300,
     'crop' => true,
@@ -24,18 +24,18 @@ $image = Image::make('/path/to/image.png',array(
 ));
 ```
 
-Will return an Imagine Image instance cropped to 300x300 and in black and white.
+Будет возвращен экземпляр Imagine Imgso, обрезанный до 300x300 и черно-белый.
 
-Here is the list of possible parameters:
+Вот список возможных параметров:
 
 | Name | Type | Description |
 | ---- |:----:|:------------|
-| width | integer | Maximum width of the image |
-| height | integer | Maximum height of the image |
-| crop | boolean | Crop the image to fit exactly in the `width` and `height` parameters |
-| grayscale | boolean | Make the image in black and white |
-| negative | boolean | Invert the image |
-| rotate | float | Rotate the image |
-| gamma | float | Control the gamma of the image |
-| blur | float | Apply some blur on the image |
-| colorize | string | Colorize the image. (Hex color value) |
+| width | integer | Максимальная ширина изображения |
+| height | integer | Максимальная высота изображения |
+| crop | boolean | Обрезайте изображение так, чтобы оно соответствовало параметрам `width` и` height` |
+| grayscale | boolean | Сделайте изображение черно-белым |
+| negative | boolean | Инвертировать изображение |
+| rotate | float | Поворот изображения |
+| gamma | float | Контролировать гамму изображения |
+| blur | float | Применить некоторые пятна на изображении |
+| colorize | string | Раскрасьте изображение. (Значение цвета Hex) |
